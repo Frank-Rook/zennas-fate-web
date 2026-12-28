@@ -1,0 +1,29 @@
+{
+	"name": "Zenna's Fate",
+	"short_name": "Zenna's Fate",
+	"description": "An action role-playing game.",
+	"start_url": "index.html",
+	"scope": "./",
+	"display": "fullscreen",
+	"orientation": "landscape",
+	"background_color": "#1a1726",
+	"theme_color": "#1a1726",
+	"icons": [
+		{
+			"src": "icon-192.png",
+			"sizes": "192x192",
+			"type": "image/png"
+		},
+		{
+			"src": "icon-512.png",
+			"sizes": "512x512",
+			"type": "image/png"
+		},
+		{
+			"src": "icon-512.png",
+			"sizes": "512x512",
+			"type": "image/png",
+			"purpose": "maskable"
+		}
+	]
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Zenna's Fate</title>
+<link rel="stylesheet" href="page.css">
+<!-- On a phone's Home Screen the game is an app of its own, without the browser's bars -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1a1726">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Zenna's Fate">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+</head>
+<body>
+<canvas id="canvas" tabindex="0">This browser cannot show the game.</canvas>
+
+<div id="cover">
+	<h1>Zenna's Fate</h1>
+	<div id="bar"><i></i></div>
+	<button id="play" hidden>Play</button>
+	<p id="note">Loading…</p>
+	<p id="home" hidden>For the full screen, tap <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M8 10H5v11h14V10h-3"/></svg> <b>Share</b> (newer iPhones have it under <b>•••</b>), then <b>Add to Home Screen</b>, and start the game from there. Your heroes come along with "Save file".</p>
+	<p id="own" hidden><a target="_blank" rel="noopener">Play it on the full screen</a></p>
+</div>
+
+<form id="name" hidden autocomplete="off">
+	<label for="name-text">What do you remember of your name?</label>
+	<input id="name-text" maxlength="12" placeholder="2 to 12 characters" enterkeyhint="go" autocapitalize="words" autocorrect="off" spellcheck="false">
+	<p id="name-error" role="alert"></p>
+	<div><button type="button" id="name-back">Back</button><button>Begin</button></div>
+</form>
+
+<div id="saves" hidden role="dialog" aria-labelledby="saves-title">
+	<div id="saves-tabs">
+		<h2 id="saves-title">Your saves</h2>
+		<button type="button" id="saves-keep" aria-pressed="true">Keep</button>
+		<button type="button" id="saves-load" aria-pressed="false">Load</button>
+		<button type="button" id="saves-close">Close</button>
+	</div>
+	<div id="keep-page">
+		<p>The game saves by itself, but browsers sometimes throw saves away. A file is safe, and you can load it on any device.</p>
+		<div class="row"><button type="button" id="keep-file">Save to a file</button><button type="button" id="keep-copy">Copy as a code</button></div>
+		<textarea id="keep-code" readonly aria-label="Your save as a code"></textarea>
+	</div>
+	<div id="load-page" hidden>
+		<div class="row"><button type="button" id="load-file">Choose a file</button><span>or paste a code:</span></div>
+		<input type="file" id="load-input" hidden>
+		<textarea id="load-code" aria-label="A code you saved" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="ZF1:"></textarea>
+		<button type="button" id="load-put" hidden>Put them into the game</button>
+	</div>
+	<p id="saves-note" role="status"></p>
+</div>
+
+<div id="turn">
+	<svg viewBox="0 0 24 24" width="96" height="96" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10.5 19h3"/></svg>
+	<p>Turn your phone sideways to play.</p>
+	<p><small>If nothing changes, switch off the rotation lock.</small></p>
+</div>
+
+<script src="page.js"></script>
+<script src="index.js"></script>
+<script>zf.load({"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":31307180,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4});</script>
+</body>
+</html>
+
