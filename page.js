@@ -13,7 +13,7 @@ window.zf = (() => {
 	// iPhones only give videos the full screen. A page gets it by being put on the Home Screen, where it runs as an app of its own,
 	// with storage of its own. That does not work from inside another page, such as itch.io's.
 	// The address of the game's own page, for those who play inside another one. They see the link only while that page is there.
-	const OWN_PAGE = 'https://frank-rook.github.io/zennas-fate/';
+	const OWN_PAGE = 'https://frank-rook.github.io/zennas-fate-web/';
 	const app = navigator.standalone === true || matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches;
 	const inside = window.top !== window.self;
 
